@@ -11,8 +11,6 @@ const app = express();
 
 
 //Middlewares
-const cors = require("cors");
-
 const allowedOrigins = [
   "http://localhost:5173",
   "https://nexora-nine-sand-14.vercel.app",
