@@ -11,16 +11,29 @@ const app = express();
 
 
 //Middlewares
+const cors = require("cors");
+
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://nexora-nine-sand-14.vercel.app",
+  "https://nexora-choudhary6.vercel.app",
+];
+
 app.use(cors({
-  origin: [
-    "http://localhost:5173",
-    "https://nexora-nine-sand-14.vercel.app",
-    "https://nexora-choudhary6.vercel.app"
-  ],
-  credentials: true,
-  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"]
+  origin: (origin, callback) => {
+    if (
+      !origin ||
+      allowedOrigins.includes(origin) ||
+      /^https:\/\/nexora-[a-z0-9]+-choudhary6\.vercel\.app$/.test(origin)
+    ) {
+      return callback(null, true);
+    }
+
+    return callback(new Error("Not allowed by CORS"));
+  },
+  credentials: true
 }));
+
 app.use(express.json());
 
 connectDB();
