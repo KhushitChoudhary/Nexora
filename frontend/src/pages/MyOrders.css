@@ -1,0 +1,42 @@
+.my-orders {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.my-orders h1 {
+    margin-bottom: 30px;
+}
+
+.order-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-header span {
+    background: #e5f8e9;
+    color: green;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.order-products {
+    margin: 15px 0;
+    line-height: 2;
+}
+
+.order-card h3:last-child {
+    color: #222;
+}
+
+

@@ -1,0 +1,161 @@
+.navbar {
+    width: 100%;
+    min-height: 80px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #222;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #e76f51;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e76f51;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.nav-actions button,
+.nav-actions a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: none;
+    background: transparent;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav-actions svg {
+    width: 21px;
+    height: 21px;
+}
+
+.nav-actions span {
+    font-size: 12px;
+}
+
+.auth-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.auth-actions a,
+.auth-actions button {
+    padding: 10px 17px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn {
+    color: #222;
+    border: 1px solid #222;
+    background: white;
+}
+
+.login-btn:hover {
+    background: #f5f5f5;
+}
+
+.register-btn,
+.logout-btn {
+    color: white;
+    background: #222;
+    border: 1px solid #222;
+}
+
+.register-btn:hover,
+.logout-btn:hover {
+    background: #e76f51;
+    border-color: #e76f51;
+}
+
+.welcome-user {
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 15px 4%;
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-actions {
+        gap: 12px;
+    }
+
+    .auth-actions {
+        gap: 7px;
+    }
+
+    .auth-actions a,
+    .auth-actions button {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .welcome-user {
+        font-size: 12px;
+    }
+}

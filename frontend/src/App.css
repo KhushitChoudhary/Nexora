@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #17243a;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* ==============================
+   HOME PAGE - HERO
+============================== */
+
+.hero {
+  min-height: 480px;
+  margin: 25px 5%;
+  padding: 80px 7%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #e9edf3, #d4deeb);
+  border-radius: 15px;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.hero-tag {
+  color: #e67e22;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.15;
+  color: #17243a;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  color: #5b6472;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.shop-btn {
+  padding: 15px 28px;
+  background: #17243a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.shop-btn:hover {
+  background: #e67e22;
+}
+
+
+/* ==============================
+   HOME PAGE - CATEGORIES
+============================== */
+
+.categories {
+  padding: 45px 7%;
+}
+
+.categories h2 {
+  font-size: 28px;
+  color: #17243a;
+  margin-bottom: 30px;
+}
+
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.category-card {
+  padding: 35px 15px;
+  text-align: center;
+  background: #f5f6f8;
+  border-radius: 10px;
+  font-size: 35px;
+}
+
+.category-card p {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 12px;
+  color: #17243a;
+}
+
+
+/* ==============================
+   RESPONSIVE - NAVBAR & HOME
+============================== */
+
+@media (max-width: 768px) {
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 50px 7%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .category-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 23px;
+  }
+
+  .hero {
+    margin: 15px 3%;
+    padding: 40px 6%;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .categories {
+    padding: 35px 5%;
+  }
+
+  .category-list {
+    gap: 12px;
+  }
+}

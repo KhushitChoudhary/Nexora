@@ -1,0 +1,48 @@
+.register-container {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.register-container h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.register-container > p {
+    text-align: center;
+    color: #666;
+}
+
+.register-container form {
+    display: grid;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.register-container input {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.register-container button {
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+}
+
+.register-container button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: red !important;
+}

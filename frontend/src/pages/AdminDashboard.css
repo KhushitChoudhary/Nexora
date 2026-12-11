@@ -1,0 +1,121 @@
+
+.admin-dashboard {
+    padding: 40px 6%;
+    min-height: 100vh;
+    background: #f8f9fc;
+}
+
+.admin-dashboard h1 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.admin-dashboard h3 {
+    color: #333;
+}
+
+.admin-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.admin-product {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.admin-product:hover {
+    transform: translateY(-5px);
+}
+
+.admin-product img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.admin-product h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.admin-product p {
+    color: #666;
+    margin: 6px 0;
+}
+
+.admin-product button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #e53935;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.admin-product button:hover {
+    background: #c62828;
+}
+
+@media (max-width: 600px) {
+    .admin-dashboard {
+        padding: 25px 5%;
+    }
+
+    .admin-dashboard h1 {
+        font-size: 25px;
+    }
+}
+
+
+
+
+
+.admin-form {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    display: grid;
+    gap: 15px;
+}
+
+.admin-form h2 {
+    margin-bottom: 5px;
+}
+
+.admin-form input,
+.admin-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.admin-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.admin-form button {
+    padding: 12px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+

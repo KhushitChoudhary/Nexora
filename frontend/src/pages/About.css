@@ -1,0 +1,49 @@
+
+.about-page {
+  min-height: 70vh;
+  padding: 80px 7%;
+  display: flex;
+  align-items: center;
+  background: #f5f6f8;
+}
+
+.about-content {
+  max-width: 700px;
+}
+
+.about-tag {
+  color: #e67e22;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.about-content h1 {
+  font-size: 45px;
+  color: #17243a;
+  margin-bottom: 22px;
+}
+
+.about-content > p:not(.about-tag) {
+  color: #626b78;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.about-shop-btn {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #17243a;
+  color: white;
+  border-radius: 6px;
+}
+
+.about-shop-btn:hover {
+  background: #e67e22;
+}
+
+@media (max-width: 600px) {
+  .about-content h1 {
+    font-size: 32px;
+  }
+}

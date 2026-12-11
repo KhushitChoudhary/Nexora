@@ -1,0 +1,270 @@
+
+.checkout-section {
+    max-width: 1100px;
+    width: 100%;
+    margin: 50px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.checkout-section h1 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+.checkout-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.checkout-container form {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.checkout-container form h2,
+.order-summary h2 {
+    color: #1e293b;
+    margin-bottom: 22px;
+}
+
+.checkout-container input,
+.checkout-container textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.checkout-container input:focus,
+.checkout-container textarea:focus {
+    border-color: #1e293b;
+    box-shadow: 0 0 0 2px rgba(30,41,59,0.08);
+}
+
+.checkout-container textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.checkout-container form button {
+    width: 100%;
+    padding: 14px;
+    background: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.checkout-container form button:hover {
+    background: #334155;
+}
+
+.checkout-container form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error-meassage {
+    color: #dc2626;
+    margin-top: 15px;
+}
+
+.order-summary {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.order-summary div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+.order-summary hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+.order-summary h3 {
+    color: #1e293b;
+    text-align: right;
+}
+
+/* Payment Section */
+
+.payment-box {
+    max-width: 550px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.payment-qr {
+    margin: 20px 0;
+}
+
+.payment-qr img {
+    display: block;
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+
+.upi-apps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.upi-app-button,
+.upi-main-link {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #17243a;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+}
+
+.upi-app-button:hover,
+.upi-main-link:hover {
+    background: #e67e22;
+}
+
+.payment-box button {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #e67e22;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.payment-note {
+    color: #666;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .checkout-section {
+        margin: 30px auto;
+    }
+
+    .checkout-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .checkout-container form {
+        padding: 20px;
+    }
+
+    .payment-box {
+        padding: 25px 20px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 525px) {
+    .checkout-section {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .checkout-section h1 {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .checkout-container form {
+        padding: 18px;
+    }
+
+    .order-summary {
+        padding: 18px;
+    }
+
+    .payment-box {
+        padding: 20px 15px;
+    }
+
+    .payment-box h2 {
+        font-size: 21px;
+    }
+
+    .upi-apps {
+        gap: 8px;
+    }
+
+    .upi-app-button,
+    .upi-main-link {
+        padding: 11px 13px;
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 360px) {
+    .checkout-section h1 {
+        font-size: 23px;
+    }
+
+    .checkout-container form {
+        padding: 14px;
+    }
+
+    .payment-box {
+        padding: 16px 10px;
+    }
+
+    .upi-apps {
+        flex-direction: column;
+    }
+
+    .upi-app-button,
+    .upi-main-link {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
