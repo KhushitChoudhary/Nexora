@@ -11,7 +11,16 @@ const app = express();
 
 
 //Middlewares
-app.use(cors());
+const cors = require("cors");
+
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "https://nexora-nine-sand-14.vercel.app"
+  ],
+  credentials: true
+}));
+
 app.use(express.json());
 
 connectDB();
